@@ -1,0 +1,128 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Page background */
+body {
+    background: #0b0f14; /* dark, night-road feel */
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Main container */
+.container {
+    width: 90%;
+    max-width: 900px;
+    background: #121826;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.6);
+}
+
+/* Header */
+h1 {
+    text-align: center;
+    margin-bottom: 6px;
+    font-size: 26px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #a0a6b8;
+    margin-bottom: 24px;
+    font-size: 14px;
+}
+
+/* Upload section */
+.upload-box {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.upload-box input {
+    background: #1c2333;
+    border: 1px solid #2c3448;
+    color: white;
+    padding: 8px;
+    border-radius: 6px;
+}
+
+.upload-box button {
+    padding: 8px 16px;
+    background: #1f6feb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.upload-box button:hover {
+    background: #388bfd;
+}
+
+/* Result section */
+.result-section {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+/* Image box */
+.image-box {
+    flex: 1;
+    background: #0b0f14;
+    border: 1px solid #2c3448;
+    border-radius: 8px;
+    min-height: 280px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.image-box img {
+    max-width: 100%;
+    max-height: 260px;
+    border-radius: 6px;
+}
+
+/* Alert box */
+.alert-box {
+    flex: 1;
+    padding: 24px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    background: #1c2333;
+    border: 2px solid #2c3448;
+    transition: all 0.3s ease;
+}
+
+/* Alert states */
+.alert-stop {
+    background: #3b0d0d;
+    border-color: #ff3b3b;
+    color: #ffb3b3;
+}
+
+.alert-slow {
+    background: #3a2f0b;
+    border-color: #ffcc00;
+    color: #ffe9a3;
+}
+
+.alert-safe {
+    background: #0d3b1a;
+    border-color: #2ecc71;
+    color: #b9f6ca;
+}
